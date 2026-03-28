@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OfflinePe</string>
+    <string name="accessibility_service_description">OfflinePe uses accessibility to read and respond to *99# USSD menus automatically so you don\'t have to type menu options manually. This is required for offline UPI payments.</string>
+    <string name="a11y_help_dialog_title">If the toggle won’t turn on</string>
+    <string name="a11y_help_dialog_body">• Android 13+ (sideloaded APK): Open App info → tap ⋮ (top right) → Allow restricted settings. Then return to Accessibility and enable OfflinePe.\n\n• Still blocked: Settings → Apps → Special app access → Restricted settings (path varies by phone).\n\n• Xiaomi / Redmi / OPPO / Realme: Also allow Autostart and set Battery to Unrestricted for OfflinePe.\n\n• Samsung: Check Security or Battery for restrictions on the app.</string>
+    <string name="a11y_help_open_app_info">Open app info</string>
+    <string name="a11y_help_got_it">Got it</string>
+    <string name="a11y_help_link">Can’t enable? Help</string>
+</resources>

@@ -1,0 +1,13 @@
+.DS_Store
+
+# Local SDK path (machine-specific)
+local.properties
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# IDE
+.idea/
+*.iml
